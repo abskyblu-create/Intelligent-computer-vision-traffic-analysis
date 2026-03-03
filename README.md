@@ -1,5 +1,9 @@
 #  Traffic Analytics using YOLOv8  Computer Vision Pipeline
 
+Youtube link:
+**https://youtu.be/HROmUGLE-4k**
+
+
 This project demonstrates an end-to-end **computer vision pipeline** that transforms raw traffic video into structured, analytics-ready insights using modern AI techniques.
 
 The system detects, tracks, and analyzes vehicles in real time, producing an annotated output video containing speed estimates, object labels, tracking IDs, and vehicle counts.
@@ -67,26 +71,6 @@ Each detected object is assigned a persistent tracking ID across frames.
 
 ### 3. Speed Estimation
 Vehicle speed is approximated using frame-to-frame displacement and FPS calibration.
-
-### 4. Vehicle Counting
-Vehicles are counted once using unique tracking IDs.
-
-### 5. OCR License Plate Extraction
-EasyOCR extracts text from vehicle regions when visible.
-
-### 6. Analytics Video Output
-Final output video contains:
-- Bounding boxes
-- Object labels
-- Tracking IDs
-- Speed information
-- Vehicle count statistics
-
----
-
-  GNU nano 8.7                       README.md                        Modified
-### 3. Speed Estimation
-Vehicle speed is approximated using frame-to-frame displacement and FPS calibra>
 
 ### 4. Vehicle Counting
 Vehicles are counted once using unique tracking IDs.
